@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en" data-design-version="nhs-blue-4"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Understand published NHS waiting times by hospital trust and specialty. Clear information to help you know what to expect."><title>WaitWise — NHS waiting times</title><style>:root{--ink:#212b32;--teal:#005eb8;--muted:#4c6272;--line:#d8dde0;--pale:#f0f4f5;--white:#fff}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:#f0f4f5;color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif}a{color:var(--teal);text-underline-offset:4px}button,select{font:inherit}button,a,select{-webkit-tap-highlight-color:transparent}button{cursor:pointer}a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #ffeb3b;outline-offset:4px}.skip{position:absolute;top:-70px;background:white;padding:12px;z-index:10}.skip:focus{top:0}header{max-width:1320px;margin:auto;height:100px;display:flex;align-items:center;gap:55px;padding:0 48px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;font:800 27px Arial,Helvetica,sans-serif;text-decoration:none;color:var(--ink);letter-spacing:-1.1px}.brand>span:last-child{color:var(--teal)}.brand-icon{display:flex;align-items:center;justify-content:center;width:37px;height:37px;background:var(--teal);border-radius:12px;color:#fff;margin-right:10px;font-size:29px;position:relative}.brand-icon span{position:absolute;font-size:17px;top:-4px;right:6px;color:#c5e4a6}nav{display:flex;gap:30px;font-size:14px}nav a{color:#4c6272;text-decoration:none}nav a.active{color:var(--ink);font-weight:700}.header-note{margin-left:auto;font-size:12px;color:var(--muted)}main{max-width:1224px;margin:auto;padding:0 48px}h1,h2,h3{font-family:Arial,Helvetica,sans-serif;line-height:1.25}h1{font-size:62px;letter-spacing:-2.6px;font-weight:650;margin:21px 0}h1 em{font-style:normal;color:var(--teal)}h2{font-size:26px;letter-spacing:-.8px;margin:0}h3{font-size:18px;letter-spacing:-.3px}.hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;min-height:407px;padding:30px 0 38px}.eyebrow{font-size:11px;font-weight:700;letter-spacing:1.7px;display:flex;align-items:center;gap:9px;color:var(--teal)}.eyebrow>span{width:6px;height:6px;background:var(--teal);border-radius:50%}.hero-copy>p{max-width:500px;font-size:17px;line-height:1.8;color:var(--muted);margin:0}.hero-features{display:flex;gap:24px;font-size:12px;color:#4c6272;margin-top:23px}.hero-art{position:relative;height:315px;width:100%;max-width:410px;justify-self:end}.finder{background:#fff;border:1px solid #d8dde0;border-radius:16px;padding:27px 30px 0;box-shadow:0 10px 30px #223d3310;scroll-margin-top:20px}.finder-heading{display:flex;justify-content:space-between;align-items:center}.finder h2{font-size:21px}.finder p{font-size:14px;color:var(--muted);margin:7px 0 20px}.pilot{background:#e8f0f8;font-size:11px;padding:5px 10px;border-radius:20px;color:#003087}form{display:flex;gap:16px;align-items:end}.field{flex:1;min-width:0}.trust-field{flex:1.45}label{font-size:13px;font-weight:600;display:block;margin-bottom:7px}select{width:100%;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%235a7068' stroke-width='1.5'%3E%3Cpath d='m5 8 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 12px center/18px;border:1px solid #4c6272;border-radius:7px;padding:13px 36px 13px 13px;font-size:14px;color:var(--ink);height:50px;text-overflow:ellipsis}.primary{background:var(--teal);color:#fff;border:0;border-radius:7px;padding:0 22px;height:50px;font-size:14px;font-weight:600;display:flex;gap:10px;align-items:center}.primary:hover{background:#003087}.primary svg{width:18px}.finder-foot{border-top:1px solid #d8dde0;margin-top:24px;padding:13px 0;font-size:12px;color:var(--muted);display:flex;gap:7px;flex-wrap:wrap}.finder-foot a{margin-left:auto}.results{padding-top:42px;outline:none}.result-heading{display:flex;justify-content:space-between;align-items:center}.muted{color:#4c6272;font-size:10px}.result-heading h2{margin:9px 0 5px;font-size:29px}.result-heading p{color:var(--muted);font-size:14px;margin:0}.date{font-size:11px;color:var(--muted);display:flex;align-items:center;gap:10px}.date strong{display:block;font-size:12px;font-weight:500;color:#212b32}.date-icon{font-size:25px;color:#4c6272}.tabs{display:flex;gap:5px;margin:25px 0 22px;background:#e8f0f8;border:1px solid #ccdff1;border-radius:8px;padding:4px;width:fit-content}.tabs button{border:0;background:transparent;color:#4c6272;padding:9px 18px;border-radius:5px;font-size:13px}.tabs .selected{background:#fff;color:var(--ink);box-shadow:0 1px 4px #123b2912;font-weight:600}.cards{display:grid;grid-template-columns:1fr 1fr 1.04fr;gap:18px}.metric{background:white;border:1px solid var(--line);border-radius:12px;padding:23px 26px;position:relative}.metric.main{background:#e8f0f8;border-color:#ccdff1}.metric-label{font-size:13px;font-weight:500;display:flex;justify-content:space-between}.metric-label span{color:#005eb8}.number{font-size:58px;line-height:1.2;font-weight:550;letter-spacing:-3px;margin:16px 0 4px;font-family:Arial,Helvetica,sans-serif}.number small{font:400 18px Arial,Helvetica,sans-serif;letter-spacing:0;margin-left:8px;color:#4c6272}.metric p{font-size:12px;color:#4c6272;margin:0}.people-row{display:flex;gap:5px;margin:15px 0 4px}.person{width:10px;height:17px;border-radius:5px 5px 3px 3px;background:#005eb8;position:relative;margin-top:7px}.person:before{content:'';position:absolute;border-radius:50%;width:6px;height:6px;background:inherit;top:-7px;left:2px}.person.faded{background:#d8dde0}.metric.secondary .number{margin-top:9px;font-size:45px}.context-card{padding:23px 24px;background:#fff;border:1px solid #d8dde0;border-radius:12px}.context-card h3{font-size:15px;margin:0 0 11px}.context-card p{font-size:13px;color:#4c6272;line-height:1.8;margin:0 0 12px}.context-card a{font-size:12px}.source-line{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:11px;color:#4c6272;margin-top:17px}.source-line button{margin-left:auto;padding:0;background:none;border:0;color:#005eb8;font-size:11px;text-decoration:underline;text-underline-offset:3px}.understand{padding-top:52px;margin-top:39px;border-top:1px solid var(--line)}.section-intro h2{margin-top:11px}.section-intro p{font-size:14px;color:var(--muted);margin:9px 0}.explain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:27px}.explain-icon{width:35px;height:35px;background:#ccdff1;border-radius:9px;color:#005eb8;font-size:27px;display:flex;align-items:center;justify-content:center}.explain-grid h3{font-size:16px;margin:15px 0 10px}.explain-grid p{font-size:14px;color:var(--muted);line-height:1.8;margin:0}.explain-grid a{display:inline-block;font-size:13px;margin-top:11px}.questions{margin-top:47px;max-width:820px}.questions h2{font-size:21px;margin-bottom:18px}details{border-bottom:1px solid var(--line);font-size:14px}summary{cursor:pointer;list-style:none;padding:16px 25px 16px 0;position:relative;font-weight:500}summary:after{content:'+';position:absolute;right:3px;font-size:20px;top:10px}details[open] summary:after{content:'−'}details p{margin:0 0 20px;color:var(--muted);line-height:1.8}.data-note{display:flex;align-items:center;gap:20px;background:#e8f0f8;padding:25px 26px;border-radius:12px;margin:45px 0}.data-icon{font-size:20px;border:1px solid #005eb8;border-radius:50%;width:35px;height:35px;flex-shrink:0;text-align:center}.data-note h3{font-size:14px;margin:0 0 7px}.data-note p{max-width:720px;font-size:12px;color:#4c6272;line-height:1.8;margin:0}.source-badge{font-size:10px;color:#003087;white-space:nowrap;margin-left:auto}footer{max-width:1224px;margin:auto;border-top:1px solid var(--line);padding:26px 48px;display:flex;align-items:center;gap:22px}footer .brand{font-size:21px}footer p,footer>span{font-size:11px;color:#4c6272}footer>span{margin-left:auto}.unavailable{font-size:28px;letter-spacing:-1px;margin:25px 0}.stage-note{font-size:12px;color:var(--muted);margin:14px 0 0}@media(min-width:1500px){header{max-width:1400px}main{max-width:1290px}.hero{min-height:440px}h1{font-size:68px}}@media(max-width:950px){header{gap:25px;padding:0 28px}.header-note{display:none}main{padding:0 28px}h1{font-size:53px}.hero-art{transform:scale(.85);transform-origin:right center}.hero-features{gap:12px}.cards{gap:12px}.metric{padding:20px}.source-badge{display:none}form{flex-wrap:wrap}.primary{padding:0 15px}.finder{padding:24px 24px 0}}@media(max-width:700px){header{height:78px;padding:0 20px;justify-content:space-between}nav{gap:15px;font-size:12px}nav a:nth-child(2){display:none}.brand{font-size:24px}.brand-icon{width:32px;height:32px}main{padding:0 20px}.hero{grid-template-columns:1fr;min-height:0;padding:36px 0 30px}.hero-art{display:none}h1{font-size:51px;margin:18px 0}.hero-copy>p{font-size:16px}.hero-features{font-size:11px;gap:18px}.eyebrow{font-size:10px}.finder{padding:22px 20px 0}.finder-heading{align-items:start;gap:12px}.pilot{font-size:10px;white-space:nowrap}.finder h2{font-size:19px}.finder p{font-size:13px}.field,.trust-field{flex:1 1 100%}.primary{width:100%;justify-content:center}.finder-foot{font-size:11px;display:block}.finder-foot a{display:block;margin-top:5px}.result-heading{display:block}.result-heading h2{font-size:26px}.result-heading p{font-size:13px}.date{margin-top:14px}.date strong{display:inline;margin-left:4px}.date-icon{font-size:19px}.tabs{width:100%}.tabs button{flex:1;padding:9px;font-size:12px}.cards{grid-template-columns:1fr 1fr}.context-card{grid-column:1/-1}.metric{padding:18px 16px}.metric-label{font-size:12px}.number{font-size:48px}.number small{font-size:15px;margin-left:4px}.metric.secondary .number{font-size:38px}.source-line button{margin:0}.understand{padding-top:32px;margin-top:30px}.explain-grid{grid-template-columns:1fr;gap:25px}.explain-grid article{position:relative;padding-left:50px}.explain-icon{position:absolute;left:0;top:13px}.explain-grid h3{margin-top:12px}.questions{margin-top:35px}.questions h2{font-size:20px}.data-note{align-items:start;padding:20px;gap:13px}.data-note p{font-size:12px}footer{padding:25px 20px;flex-wrap:wrap;gap:8px 20px}footer>span{margin-left:0;width:100%}footer p{margin:0}.unavailable{font-size:22px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* NHS-palette clinical presentation; WaitWise remains an independent service. */
+header{max-width:none;background:#005eb8;color:#fff;height:90px;padding-inline:max(32px,calc((100vw - 1128px)/2));gap:40px;border-bottom:5px solid #003087}
+header .brand,header .brand>span:last-child,header nav a,header nav a.active,header .header-note{color:#fff}
+.brand{font-weight:700;letter-spacing:-.8px}.brand-icon{background:#fff;color:#005eb8;border-radius:3px;font-size:32px;font-weight:400}
+header nav a{padding:10px 0;border-bottom:3px solid transparent}header nav a.active{border-bottom-color:#fff}header nav a:hover{border-bottom-color:#ccdff1}
+.header-note{max-width:145px;font-size:13px;line-height:1.4}h1{font-weight:700;letter-spacing:-1.8px;font-size:56px}h2,h3{font-weight:700;letter-spacing:-.4px}
+.hero{min-height:375px;gap:25px;padding:38px 0}.hero-copy>p{font-size:18px;line-height:1.65}.eyebrow{font-size:12px;letter-spacing:1.2px}.eyebrow>span{display:none}.hero-features{font-size:14px;gap:20px}
+.hero-art{height:auto;max-width:365px}.medical-illustration{display:block;width:100%;height:auto}.art-caption{text-align:center;font-size:14px;color:#4c6272;margin-top:8px}
+.finder{border-radius:4px;box-shadow:none;border-top:5px solid #005eb8}.finder h2{font-size:24px}.finder p{font-size:16px}.pilot{font-size:13px;border-radius:3px;font-weight:700}
+label{font-size:16px;font-weight:700}select{border-radius:3px;font-size:16px;height:52px}.primary{border-radius:3px;font-size:16px;height:52px;box-shadow:0 3px 0 #003087;padding-inline:18px;white-space:nowrap}.primary:active{transform:translateY(2px);box-shadow:none}
+.finder-foot{font-size:14px}.result-heading h2{font-size:32px}.result-heading p{font-size:16px}.date,.date strong{font-size:14px}.tabs{border-radius:3px;padding:0;gap:0;background:white;border:1px solid #005eb8}.tabs button{font-size:16px;border-radius:0;padding:12px 20px;color:#005eb8}.tabs .selected{background:#005eb8;color:white;box-shadow:none}.tabs button:hover{box-shadow:inset 0 -3px #003087}
+.metric,.context-card{border-radius:4px}.metric{border-top:4px solid #005eb8}.metric.main{background:#fff;border-color:#d8dde0;border-top-color:#005eb8}.number{color:#005eb8;font-weight:700}.metric-label{font-size:16px;font-weight:700;line-height:1.45}.metric p{font-size:14px}.context-card{border-left:4px solid #005eb8;background:#e8f0f8}.context-card h3{font-size:18px}.context-card p,.context-card a{font-size:16px;line-height:1.6}.source-line,.source-line button{font-size:13px}.stage-note{font-size:14px}.section-intro p,.explain-grid p{font-size:16px}.explain-grid h3{font-size:18px}.explain-grid a{font-size:16px}.explain-icon{border-radius:3px}.questions h2{font-size:24px}details{font-size:16px}summary{color:#005eb8;font-weight:700}.data-note{border-radius:3px;border-left:4px solid #005eb8}.data-note h3{font-size:18px}.data-note p{font-size:14px}.source-badge{font-size:12px}footer p,footer>span{font-size:13px}
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #ffeb3b;outline-offset:3px;box-shadow:0 0 0 5px #212b32}
+@media(max-width:1100px){header{padding-inline:28px;gap:30px}.header-note{display:none}.hero-features{flex-wrap:wrap;gap:6px 18px}.primary{font-size:14px}}
+@media(max-width:700px){header{padding:0 20px;height:78px;gap:20px}header nav{gap:16px;font-size:14px}header nav a:first-child{display:none}.hero{min-height:0;padding:30px 0;display:block}h1{font-size:42px;letter-spacing:-1px}.hero-copy>p{font-size:17px}.hero-features{font-size:14px}.finder h2{font-size:22px}.finder-heading{flex-wrap:wrap;gap:0}.pilot{margin-bottom:18px}.finder p{margin-bottom:12px}.primary{font-size:16px}.tabs button{font-size:14px;padding:12px 10px}.metric-label{font-size:14px}.result-heading h2{font-size:28px}.date,.date strong{font-size:14px}.context-card p{font-size:16px}.data-note p{font-size:14px}}
+@media(max-width:380px){.cards{grid-template-columns:1fr}.context-card{grid-column:auto}h1{font-size:36px}}
+</style></head>
+<body><a class="skip" href="#finder">Skip to waiting time search</a><header><a class="brand" href="./" aria-label="WaitWise home"><span class="brand-icon" aria-hidden="true">+</span>Wait<span>Wise</span></a><nav aria-label="Main navigation"><a class="active" href="#finder">Find waiting times</a><a href="#understand">Understanding your wait</a><a href="#sources">Our data</a></nav><span class="header-note">Independent patient information</span></header>
+<main><section class="hero"><div class="hero-copy"><div class="eyebrow"><span></span> NHS WAITING TIMES, MADE CLEARER</div><h1>Understand your<br><em>NHS waiting time.</em></h1><p>Find published waiting times for your NHS trust and specialty. Know what to expect, and feel more informed about what comes next.</p><div class="hero-features"><span>✓ Published NHS data</span><span>✓ No personal details needed</span></div></div><div class="hero-art" aria-hidden="true"><svg class="medical-illustration" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="32" y="28" width="336" height="245" rx="8" fill="#e8f0f8"/><path d="M32 226H368M76 28V273M324 28V273" stroke="#ccdff1"/><rect x="88" y="89" width="211" height="155" rx="3" fill="white" stroke="#005eb8" stroke-width="3"/><rect x="151" y="48" width="86" height="197" rx="3" fill="white" stroke="#005eb8" stroke-width="3"/><path d="M187 66H201V79H214V93H201V106H187V93H174V79H187V66Z" fill="#005eb8"/><path d="M169 125H184V143H169ZM204 125H219V143H204ZM169 158H184V176H169ZM204 158H219V176H204ZM107 108H128V128H107ZM107 144H128V164H107ZM107 180H128V200H107ZM258 108H279V128H258ZM258 144H279V164H258ZM258 180H279V200H258Z" fill="#ccdff1"/><path d="M178 244V204H210V244" fill="#005eb8"/><path d="M194 204V244" stroke="white" stroke-width="2"/><path d="M65 245H327" stroke="#003087" stroke-width="3"/><circle cx="307" cy="208" r="41" fill="white" stroke="#005eb8" stroke-width="3"/><path d="M307 183V209L323 218" stroke="#005eb8" stroke-width="4" stroke-linecap="round"/><circle cx="307" cy="208" r="4" fill="#005eb8"/></svg><div class="art-caption">Hospital information. Clearly explained.</div></div></section>
+<section id="finder" class="finder" aria-labelledby="finder-title"><div class="finder-heading"><div><h2 id="finder-title">Find your waiting time</h2><p>Start with the trust and specialty on your referral letter.</p></div><span class="pilot">6 NHS trusts</span></div><form id="search-form"><div class="field trust-field"><label for="trust">Hospital trust</label><select id="trust"><option value="bedfordshire">Bedfordshire Hospitals NHS Foundation Trust</option><option value="east">East and North Hertfordshire Teaching NHS Trust</option><option value="imperial">Imperial College Healthcare NHS Trust</option><option value="london-north-west">London North West University Healthcare NHS Trust</option><option value="royal-free">Royal Free London NHS Foundation Trust</option><option value="west" selected>West Hertfordshire Teaching Hospitals NHS Trust</option></select></div><div class="field"><label for="specialty">Surgery or specialty</label><select id="specialty"></select></div><button class="primary" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>View waiting times</button></form><div class="finder-foot"><span>ⓘ</span> This pilot covers selected specialties at six trusts in London and the East of England. <a href="https://www.myplannedcare.nhs.uk/">Find another NHS trust</a></div></section>
+<section class="results" id="results" aria-labelledby="results-title" tabindex="-1"><div class="result-heading"><div><div class="eyebrow muted">YOUR WAITING TIME OVERVIEW</div><h2 id="results-title">General surgery</h2><p id="trust-name"></p></div><div class="date"><span class="date-icon">▦</span><div>Source updated <strong id="source-updated">4 December 2026</strong></div></div></div><div class="tabs" role="group" aria-label="Waiting time stage"><button class="selected" id="treatment-tab" aria-pressed="true" type="button">Treatment</button><button id="appointment-tab" aria-pressed="false" type="button">First outpatient appointment</button></div><div id="result-content" aria-live="polite"></div><div class="source-line"><span>Source: <a id="source-link" href="https://www.myplannedcare.nhs.uk/east/west-hertfordshire/">NHS My Planned Care</a> · Published snapshot, checked <span id="checked-on">10 December 2026</span></span><button id="copy-link" type="button">Copy link to these results</button><span id="copy-status" role="status"></span></div></section>
+<section id="understand" class="understand"><div class="section-intro"><div class="eyebrow muted">PUTTING THE NUMBERS IN CONTEXT</div><h2>Your wait, explained.</h2><p>A useful guide, with room for your individual circumstances.</p></div><div class="explain-grid"><article><div class="explain-icon">≈</div><h3>An average, not a deadline</h3><p>These figures describe a specialty as a whole. Your procedure and clinical priority can affect how long you wait.</p></article><article><div class="explain-icon people">♧</div><h3>What does “8 in 10” mean?</h3><p>Eight out of ten patients were seen within the time shown. Some patients waited longer.</p></article><article><div class="explain-icon">☷</div><h3>Keep your team in the loop</h3><p>Your hospital team can discuss your own appointment. Have your referral letter handy when you contact them.</p><a id="hospital-link" href="https://www.westhertshospitals.nhs.uk/">Visit your trust’s website</a></article></div></section>
+<section class="questions"><h2>A few things you might be wondering</h2><details><summary>Can I see the wait for my exact operation?</summary><p>This first version uses specialty-level data, such as general surgery. It does not yet have verified figures for individual operations. Check your referral letter for your specialty and ask your hospital about your specific procedure.</p></details><details><summary>Is this how much longer I have left to wait?</summary><p>No. These published figures are not a countdown or a personal appointment estimate. Do not subtract time you have already waited, or add the appointment and treatment figures together.</p></details><details><summary>What if information is unavailable?</summary><p>We show “Not available” when the source has no figure. This does not mean there is no waiting list or that the service is unavailable.</p></details></section>
+<section id="sources" class="data-note"><div class="data-icon">✓</div><div><h3>Clear about our data. Clear about its limits.</h3><p>Figures are manually verified snapshots from <a href="https://www.myplannedcare.nhs.uk/">NHS My Planned Care</a>, not a live feed. They cover routine planned care and are not personal medical advice. Treatment may include surgical and non-surgical care. Always check the linked source for updates.</p></div><span class="source-badge">Published NHS sources</span></section></main><footer><a class="brand" href="./">Wait<span>Wise</span></a><p>Clear information for your planned care.</p><span>Independent service · Not affiliated with the NHS</span></footer><script>const trusts = {
+  west: {sourceUpdated: '4 December 2026', checkedOn: '10 December 2026', name: 'West Hertfordshire Teaching Hospitals NHS Trust', source: 'https://www.myplannedcare.nhs.uk/east/west-hertfordshire/', website: 'https://www.westhertshospitals.nhs.uk/', specialties: {'General surgery':[8,10,11,19], 'Breast':[null,null,2,3], 'Colorectal':[null,null,12,16], 'Ear, nose and throat':[23,38,26,43], 'Gynaecology':[8,16,12,18], 'Ophthalmology':[11,18,15,26], 'Orthopaedics':[18,26,30,48], 'Spinal surgery':[null,null,23,27], 'Urology':[13,22,15,26], 'Vascular':[28,38,27,34], 'Upper gastrointestinal surgery':[null,null,null,null]}},
+  east: {sourceUpdated: '4 December 2026', checkedOn: '10 December 2026', name: 'East and North Hertfordshire Teaching NHS Trust', source: 'https://www.myplannedcare.nhs.uk/east/east-north-hertfordshire/', website: 'https://www.enherts-tr.nhs.uk/', specialties: {'General surgery':[15,20,20,32], 'Breast':[1,2,3,2], 'Cardiology':[10,15,11,16]}},
+  "royal-free": {
+    "name": "Royal Free London NHS Foundation Trust",
+    "source": "https://www.myplannedcare.nhs.uk/london/royal-free-london/",
+    "website": "https://www.royalfree.nhs.uk/",
+    "specialties": {
+      "General surgery": [
+        26,
+        35,
+        36,
+        53
+      ],
+      "Breast": [
+        4,
+        6,
+        3,
+        4
+      ],
+      "Cardiology": [
+        12,
+        26,
+        22,
+        37
+      ],
+      "Colorectal": [
+        27,
+        38,
+        17,
+        32
+      ],
+      "Dermatology": [
+        15,
+        21,
+        11,
+        18
+      ],
+      "Gynaecology": [
+        21,
+        36,
+        20,
+        37
+      ]
+    },
+    "sourceUpdated": "4 December 2026",
+    "checkedOn": "10 December 2026"
+  },
+  "imperial": {
+    "name": "Imperial College Healthcare NHS Trust",
+    "source": "https://www.myplannedcare.nhs.uk/london/imperial-college/",
+    "website": "https://www.imperial.nhs.uk/",
+    "specialties": {
+      "General surgery": [
+        9,
+        12,
+        21,
+        43
+      ],
+      "Breast": [
+        7,
+        16,
+        5,
+        5
+      ],
+      "Cardiology": [
+        9,
+        14,
+        16,
+        28
+      ],
+      "Cardiothoracic surgery": [
+        5,
+        8,
+        13,
+        21
+      ],
+      "Colorectal": [
+        13,
+        21,
+        16,
+        30
+      ],
+      "Gynaecology": [
+        11,
+        18,
+        13,
+        20
+      ]
+    },
+    "sourceUpdated": "4 December 2026",
+    "checkedOn": "10 December 2026"
+  },
+  "bedfordshire": {
+    "name": "Bedfordshire Hospitals NHS Foundation Trust",
+    "source": "https://www.myplannedcare.nhs.uk/east/bedford/",
+    "website": "https://www.bedfordshirehospitals.nhs.uk/",
+    "specialties": {
+      "General surgery": [
+        25,
+        41,
+        32,
+        50
+      ],
+      "Breast": [
+        2,
+        3,
+        5,
+        5
+      ],
+      "Cardiology": [
+        14,
+        21,
+        29,
+        41
+      ],
+      "Colorectal": [
+        7,
+        14,
+        12,
+        20
+      ],
+      "Dermatology": [
+        19,
+        44,
+        28,
+        48
+      ],
+      "Gynaecology": [
+        16,
+        28,
+        20,
+        39
+      ]
+    },
+    "sourceUpdated": "4 December 2026",
+    "checkedOn": "10 December 2026"
+  },
+  "london-north-west": {
+    "name": "London North West University Healthcare NHS Trust",
+    "source": "https://www.myplannedcare.nhs.uk/london/london-north-west/",
+    "website": "https://www.lnwh.nhs.uk/",
+    "specialties": {
+      "General surgery": [
+        7,
+        10,
+        20,
+        37
+      ],
+      "Breast": [
+        5,
+        9,
+        5,
+        5
+      ],
+      "Cardiology": [
+        16,
+        27,
+        23,
+        35
+      ],
+      "Colorectal": [
+        19,
+        34,
+        18,
+        33
+      ],
+      "Dermatology": [
+        28,
+        36,
+        15,
+        33
+      ],
+      "Gynaecology": [
+        17,
+        28,
+        17,
+        30
+      ]
+    },
+    "sourceUpdated": "4 December 2026",
+    "checkedOn": "10 December 2026"
+  }
+};
+const $ = id => document.getElementById(id);
+let selectedTrust = 'west', selectedSpecialty = 'General surgery', stage = 'treatment';
+function fillSpecialties(preferred) {
+ const names = Object.keys(trusts[$('trust').value].specialties);
+ $('specialty').replaceChildren(...names.map(name => new Option(name, name)));
+ if(names.includes(preferred)) $('specialty').value = preferred;
+}
+function metric(value) {return value === null ? '<div class="unavailable">Not available</div>' : `<div class="number">${value}<small>weeks</small></div>`;}
+function render(updateUrl = true) {
+ const trust = trusts[selectedTrust];
+ const offset = stage === 'treatment' ? 2 : 0;
+ const [mean, percentile] = trust.specialties[selectedSpecialty].slice(offset,offset+2);
+ $('results-title').textContent = selectedSpecialty;
+ $('trust-name').textContent = trust.name;
+ $('source-link').href = trust.source;
+ $('source-updated').textContent = trust.sourceUpdated;
+ $('checked-on').textContent = trust.checkedOn;
+ $('hospital-link').href = trust.website;
+ $('treatment-tab').classList.toggle('selected', stage === 'treatment');
+ $('appointment-tab').classList.toggle('selected', stage === 'appointment');
+ $('treatment-tab').setAttribute('aria-pressed', String(stage === 'treatment'));
+ $('appointment-tab').setAttribute('aria-pressed', String(stage === 'appointment'));
+ $('result-content').innerHTML = `<div class="cards"><article class="metric main"><div class="metric-label">Average waiting time <span aria-hidden="true">◷</span></div>${metric(mean)}<p>${mean === null ? 'No figure published in this snapshot.' : 'The published mean for this specialty.'}</p></article><article class="metric secondary"><div class="metric-label">8 in 10 patients seen within</div><div class="people-row" aria-hidden="true">${Array.from({length:10},(_,i)=>`<span class="person ${i>7?'faded':''}"></span>`).join('')}</div>${metric(percentile)}<p>${percentile === null ? 'No figure published in this snapshot.' : 'Some patients wait longer than this.'}</p></article><aside class="context-card"><h3>A guide to what to expect</h3><p>These are specialty-level figures, not a personal estimate for your operation. Your hospital can advise on your own care.</p><a href="#understand">Understanding these numbers</a></aside></div><p class="stage-note">Showing ${stage === 'treatment' ? 'treatment' : 'first outpatient appointment'} waits for routine planned care. Do not add the two stages together.</p>`;
+ if(updateUrl) {const url=new URL(location.href);url.searchParams.set('trust',selectedTrust);url.searchParams.set('specialty',selectedSpecialty);url.searchParams.set('stage',stage);history.replaceState(null,'',url);}
+ $('copy-status').textContent='';
+}
+$('trust').addEventListener('change',()=>fillSpecialties($('specialty').value));
+$('search-form').addEventListener('submit',event=>{event.preventDefault(); selectedTrust=$('trust').value;selectedSpecialty=$('specialty').value;render();$('results').focus({preventScroll:true});$('results').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});});
+$('treatment-tab').addEventListener('click',()=>{stage='treatment';render();});
+$('appointment-tab').addEventListener('click',()=>{stage='appointment';render();});
+$('copy-link').addEventListener('click',async()=>{try {await navigator.clipboard.writeText(location.href);$('copy-status').textContent='Link copied';}catch{$('copy-status').textContent='Copy the address from your browser to share these results.';}});
+$('trust').replaceChildren(...Object.entries(trusts).sort((a,b)=>a[1].name.localeCompare(b[1].name)).map(([id,trust])=>new Option(trust.name,id)));
+const params = new URLSearchParams(location.search);
+if(Object.hasOwn(trusts,params.get('trust'))) selectedTrust=params.get('trust');
+$('trust').value=selectedTrust;
+fillSpecialties(params.get('specialty'));
+selectedSpecialty=$('specialty').value;
+if(params.get('stage')==='appointment') stage='appointment';
+render();
+</script></body></html>
